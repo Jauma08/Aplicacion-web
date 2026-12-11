@@ -1,0 +1,14 @@
+html{
+    font-family: cursive;
+}
+
+img{
+    width: 50px;
+    height: auto;
+}
+
+header{
+    text-align: center;
+    background-color: #f09595;
+    padding:20px
+}
